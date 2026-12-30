@@ -1,0 +1,38 @@
+{
+  "eos_id": "eos4rta",
+  "slug": "malaria-mmv",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "confidential",
+  "caveat": "The training data is confidential.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "ic50_nf54_ldh_72h_1um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "ic50_nf54_lum_72h_1um_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "perc_nf54_ldh_72h_50_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    },
+    {
+      "name": "perc_nf54_lum_72h_50_rank",
+      "status": "confidential",
+      "reason_code": "confidential",
+      "reason": "The training data is confidential."
+    }
+  ]
+}
